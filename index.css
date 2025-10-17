@@ -1,0 +1,130 @@
+.u-section-1 .u-sheet-1 {
+  min-height: 400px;
+}
+
+.u-section-1 .u-image-1 {
+  width: 300px;
+  height: 122px;
+  margin: 20px auto 0;
+}
+
+.u-section-1 .u-text-1 {
+  font-family: ArabicUIDisplayMedium;
+  margin: 30px auto 0;
+}
+
+.u-section-1 .u-text-2 {
+  font-family: alfont_com_Battekh;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0;
+}
+
+.u-section-1 .u-btn-1 {
+  --radius: 6px;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  background-image: none;
+  font-family: "Open Sans", sans-serif;
+  margin: 30px auto 60px;
+  padding: 8px 33px;
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 260px;
+  }
+
+  .u-section-1 .u-image-1 {
+    height: 109px;
+    margin-top: 7px;
+  }
+
+  .u-section-1 .u-text-1 {
+    font-family: alfont_com_Battekh;
+    width: auto;
+    margin-top: 32px;
+  }
+
+  .u-section-1 .u-text-2 {
+    width: auto;
+    margin-top: -73px;
+  }
+
+  .u-section-1 .u-btn-1 {
+    font-family: ArabicUIDisplayMedium;
+    margin-top: 61px;
+    margin-bottom: 21px;
+  }
+}.u-section-2 .u-sheet-1 {
+  min-height: 260px;
+}
+
+.u-section-2 .u-text-1 {
+  font-family: alfont_com_Battekh;
+  width: auto;
+  margin: 19px auto 0;
+}
+
+@media (max-width: 575px) {
+  .u-section-2 .u-sheet-1 {
+    min-height: 247px;
+  }
+
+  .u-section-2 .u-text-1 {
+    margin: 0 0 16px;
+  }
+}.u-section-3 .u-sheet-1 {
+  min-height: 247px;
+}
+
+.u-section-3 .u-text-1 {
+  font-family: alfont_com_Battekh;
+  width: auto;
+  margin: 0 0 16px;
+}
+
+@media (max-width: 575px) {
+  .u-section-3 .u-sheet-1 {
+    min-height: 172px;
+  }
+
+  .u-section-3 .u-text-1 {
+    margin-bottom: 7px;
+  }
+}.u-section-4 .u-sheet-1 {
+  min-height: 172px;
+}
+
+.u-section-4 .u-text-1 {
+  font-family: alfont_com_Battekh;
+  width: auto;
+  margin: 0 0 7px;
+}
+
+@media (max-width: 575px) {
+  .u-section-4 .u-sheet-1 {
+    min-height: 185px;
+  }
+
+  .u-section-4 .u-text-1 {
+    margin-bottom: 20px;
+  }
+}@font-face {
+  font-family: 'ArabicUIDisplayMedium';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/ArabicUIDisplayMedium.otf);
+}
+/* page-custom-fonts */
+@font-face {
+  font-family: 'ArabicUIDisplayMedium';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/ArabicUIDisplayMedium.otf);
+}@font-face {
+  font-family: 'alfont_com_Battekh';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/alfont_com_Battekh.otf);
+}
